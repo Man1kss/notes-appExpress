@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список заметок - API</title>
+</head>
+<body>
+    <h1>API для управления заметками</h1>
+    <p>Используйте следующие эндпоинты:</p>
+    <ul>
+        <li>GET /api/notes - все заметки</li>
+        <li>GET /api/notes/:id - заметка по ID</li>
+        <li>GET /api/notes/search?title=текст - поиск по заголовку</li>
+        <li>POST /api/notes - создать заметку (JSON: title, content)</li>
+        <li>PUT /api/notes/:id - обновить заметку</li>
+        <li>DELETE /api/notes/:id - удалить заметку</li>
+    </ul>
+</body>
+</html>
