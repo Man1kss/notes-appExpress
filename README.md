@@ -23,3 +23,19 @@ npm start
 - controllers/notesController.js - логика
 - middleware/logger.js - пользовательский middleware
 - public/ - статические файлы
+
+## Скриншоты
+
+![get](image.png)
+
+![get](image-1.png)
+
+![post](image-2.png)
+
+![put](image-3.png)
+
+![get](image-4.png)
+
+![delete](image-5.png)
+
+![терминал](image-6.png)
