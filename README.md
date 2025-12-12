@@ -26,16 +26,16 @@ npm start
 
 ## Скриншоты
 
-![get](image.png)
+![get](screenshots/image.png)
 
-![get](image-1.png)
+![get](screenshots/image-1.png)
 
-![post](image-2.png)
+![post](screenshots/image-2.png)
 
-![put](image-3.png)
+![put](screenshots/image-3.png)
 
-![get](image-4.png)
+![get](screenshots/image-4.png)
 
-![delete](image-5.png)
+![delete](screenshots/image-5.png)
 
-![терминал](image-6.png)
+![терминал](screenshots/image-6.png)
